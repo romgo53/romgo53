@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **HouseManager App**
 
-- 🌱 I’m currently learning **Spring**
+- 🌱 I’m currently learning **AI**
 
 - 📫 How to reach me **romgo53@gmail.com**
 
