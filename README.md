@@ -5,13 +5,13 @@
 
 <!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=romgo53" alt="romgo53" /></a> </p> -->
 
-- 🔭 I’m currently working on **HouseManager App**
+- 🔭 I’m currently working on **Jobscope**
 
-- 🌱 I’m currently learning **AI**
+- 🌱 I’m currently learning **New AI Tools**
 
 - 📫 How to reach me **romgo53@gmail.com**
 
-- 📄 Know about my experiences [link to my resume](https://drive.google.com/file/d/1KWnKLNsl5I_BW-ZHkPryKynRWY8nz_g1/view?usp=sharing)
+- 📄 Know about my experience [link to my resume](https://drive.google.com/file/d/1BxDQ26A_YWA0z1PHTIGyxu4HMj8eMXG1/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
